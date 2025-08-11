@@ -1,0 +1,13 @@
+SpeechRecognition==3.10.0
+pyttsx3==2.90
+PyAudio==0.2.13
+wikipedia==1.4.0
+pyjokes==0.6.0
+requests==2.31.0
+newsapi-python==0.2.6
+pyautogui==0.9.54
+pytesseract==0.3.10
+Pillow==10.0.0
+opencv-python==4.8.0.74
+deep-translator==1.11.4
+forex-python==1.8
